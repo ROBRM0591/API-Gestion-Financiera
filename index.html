@@ -15,23 +15,24 @@
     <div class="container">
         <h1>Conectar a MySQL</h1>
         <form action="connect.php" method="POST">
-            <label for="server_name">Nombre Servidor:</label>
-            <input type="text" id="server_name" name="server_name" value="hopper.proxy.rlwy.net" required>
+            <label for="user_name">MySQL Username</label>
+            <input type="text" id="user_name" name="user_name" value="if0_39927708" required>
             
-            <label for="server_port">Puerto:</label>
-            <input type="text" id="server_port" name="server_port" value="48142" required>
+            <label for="password">MySQL Password</label>
+            <input type="password" id="password" name="password"  value="94PC06zmDWaJSku" required>
 
-            <label for="user_name">Nombre Usuario:</label>
-            <input type="text" id="user_name" name="user_name" value="root" required>
-
-            <label for="password">Contraseña:</label>
-            <input type="password" id="password" name="password"  value="bAXbctkLKIfxpHxwyrLfSNzbjEjhiovY">
-
-            <label for="db_name">Nombre Base de Datos:</label>
-            <input type="text" id="db_name" name="db_name"  value="railway" required>
+            <label for="db_name">MySQL Database Name</label>
+            <input type="text" id="db_name" name="db_name"  value="if0_39927708_icash_db" required>
+         
+            <label for="host_name">MySQL Hostname</label>
+            <input type="text" id="host_name" name="host_name" value="185.27.134.119" required>
+                                 
+            <label for="host_port">MySQL Host Port</label>
+            <input type="text" id="host_port" name="host_port" value="3306" required>
 
             <button type="submit">CONECTAR</button>
         </form>
     </div>
 </body>
+
 </html>
