@@ -1,20 +1,24 @@
 <?php
 header('Content-Type: application/json');
 
-// Credenciales de conexión
-/*$servername = "localhost";
-$username = "root";
-$password = "";
-$dbname = "budgetmaster";*/
-
-$servername = "hopper.proxy.rlwy.net";
+/* $servername = "hopper.proxy.rlwy.net";
 $username = "root";
 $password = "bAXbctkLKIfxpHxwyrLfSNzbjEjhiovY";
 $dbname = "railway";
 $serverport = "48142";
 
 // Crea la conexión
-$conn = new mysqli($servername, $username, $password, $dbname, $serverport);
+$conn = new mysqli($servername, $username, $password, $dbname, $serverport); */ 
+
+// Credenciales de la base de datos InfinityFree
+$hostname = "185.27.134.119";
+$username = "if0_39927708";
+$password = "94PC06zmDWaJSku";
+$dbname = "if0_39927708_icash_db";
+$hostport = "3306";
+
+// Crea la conexión
+$conn = new mysqli($hostname, $username, $password, $dbname, $hostport);
 
 // Verifica la conexión
 if ($conn->connect_error) {
@@ -239,4 +243,5 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET' && isset($_GET['action'])) {
 
 $conn->close();
 echo json_encode($response);
+
 ?>
